@@ -1,0 +1,6 @@
+{
+  "name": "Bhavishya Portfolio",
+  "description": "Modern technical and cybersecurity portfolio of Bhavishya Jakhar, featuring interactive timeline, terminal console, and skills matrix.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

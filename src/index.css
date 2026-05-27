@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Permanent+Marker&family=Inter:wght@400;500;600;750;800&family=JetBrains+Mono:wght@400;500;700&family=Alex+Brush&family=Sacramento&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-serif: "Syne", sans-serif;
+  --font-graffiti: "Permanent Marker", cursive;
+  --font-signature: "Alex Brush", cursive;
+}
+
+@layer utilities {
+  /* custom scrollbar */
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: #262626;
+    border-radius: 4px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    background: #404040;
+  }
+}
