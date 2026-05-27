@@ -12,7 +12,7 @@ interface HeroProps {
 // Place your image file in the public folder (e.g., /public/profile.jpg) 
 // and update the file path below. You can easily modify this yourself!
 // ==========================================
-const PROFILE_IMAGE_PATH = "/src/assets/images/photo.jpeg";
+const PROFILE_IMAGE_PATH = "/photo.jpeg";
 
 export default function Hero({ onViewCV }: HeroProps) {
   const scrollToSection = (id: string) => {
